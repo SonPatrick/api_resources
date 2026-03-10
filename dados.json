@@ -1,0 +1,162 @@
+[
+  {
+    "nome": "Laboratório de Informática A",
+    "numero": "101",
+    "capacidade": 30,
+    "temComputador": true,
+    "localizacao": "Bloco A - Térreo",
+    "recursosDidaticos": "Projetor, Quadro Branco, Ar-condicionado"
+  },
+  {
+    "nome": "Sala de Teoria Geral",
+    "numero": "202",
+    "capacidade": 45,
+    "temComputador": false,
+    "localizacao": "Bloco B - 2º Andar",
+    "recursosDidaticos": "Quadro Negro, Sistema de Som"
+  },
+  {
+    "nome": "Auditório Master",
+    "numero": "AUD-01",
+    "capacidade": 150,
+    "temComputador": true,
+    "localizacao": "Prédio Central",
+    "recursosDidaticos": "Palco, Microfones, Projetor 4K, Wi-Fi"
+  },
+  {
+    "nome": "Sala de Reuniões",
+    "numero": "305",
+    "capacidade": 12,
+    "temComputador": true,
+    "localizacao": "Bloco Administrativo",
+    "recursosDidaticos": "TV 55 polegadas, Webcam para conferência"
+  },
+  {
+    "nome": "Laboratório de Hardware",
+    "numero": "105",
+    "capacidade": 20,
+    "temComputador": true,
+    "localizacao": "Bloco A - Térreo",
+    "recursosDidaticos": "Bancadas técnicas, Osciloscópios, Ferramentas"
+  },
+  {
+    "nome": "Sala de Artes",
+    "numero": "401",
+    "capacidade": 25,
+    "temComputador": false,
+    "localizacao": "Bloco C - Cobertura",
+    "recursosDidaticos": "Cavaletes, Pias, Armários"
+  },
+  {
+    "nome": "Sala de Aula Padrão",
+    "numero": "201",
+    "capacidade": 40,
+    "temComputador": false,
+    "localizacao": "Bloco B - 2º Andar",
+    "recursosDidaticos": "Quadro Branco, Ventiladores"
+  },
+  {
+    "nome": "Laboratório de Química",
+    "numero": "L-03",
+    "capacidade": 24,
+    "temComputador": false,
+    "localizacao": "Bloco de Ciências",
+    "recursosDidaticos": "Capela de exaustão, Bicos de Bunsen"
+  },
+  {
+    "nome": "Sala de Videoconferência",
+    "numero": "302",
+    "capacidade": 15,
+    "temComputador": true,
+    "localizacao": "Bloco B - 3º Andar",
+    "recursosDidaticos": "Codec Cisco, Câmeras PTZ, Microfones de teto"
+  },
+  {
+    "nome": "Espaço Maker",
+    "numero": "MK-10",
+    "capacidade": 20,
+    "temComputador": true,
+    "localizacao": "Bloco de Engenharia",
+    "recursosDidaticos": "Impressora 3D, Cortadora Laser, Notebooks"
+  },
+  {
+    "nome": "Sala de Música",
+    "numero": "501",
+    "capacidade": 15,
+    "temComputador": false,
+    "localizacao": "Bloco de Humanas",
+    "recursosDidaticos": "Piano, Isolamento Acústico, Estantes de partitura"
+  },
+  {
+    "nome": "Sala de Estudo Individual",
+    "numero": "B-01",
+    "capacidade": 8,
+    "temComputador": false,
+    "localizacao": "Biblioteca - Subsolo",
+    "recursosDidaticos": "Iluminação individual, Tomadas"
+  },
+  {
+    "nome": "Laboratório de Redes",
+    "numero": "108",
+    "capacidade": 22,
+    "temComputador": true,
+    "localizacao": "Bloco A - Térreo",
+    "recursosDidaticos": "Racks, Switches, Cabeamento estruturado"
+  },
+  {
+    "nome": "Sala de Seminários",
+    "numero": "405",
+    "capacidade": 35,
+    "temComputador": false,
+    "localizacao": "Bloco C - 1º Andar",
+    "recursosDidaticos": "Cadeiras universitárias, Projetor"
+  },
+  {
+    "nome": "Laboratório de Física",
+    "numero": "L-05",
+    "capacidade": 25,
+    "temComputador": false,
+    "localizacao": "Bloco de Ciências",
+    "recursosDidaticos": "Kits de mecânica, Gerador de Van de Graaff"
+  },
+  {
+    "nome": "Sala de Desenho Técnico",
+    "numero": "210",
+    "capacidade": 30,
+    "temComputador": false,
+    "localizacao": "Bloco B - 2º Andar",
+    "recursosDidaticos": "Pranchetas inclináveis, Luminárias"
+  },
+  {
+    "nome": "Mini Auditório",
+    "numero": "MA-02",
+    "capacidade": 60,
+    "temComputador": true,
+    "localizacao": "Bloco D - Térreo",
+    "recursosDidaticos": "Projetor, Sistema de som, Wi-fi"
+  },
+  {
+    "nome": "Laboratório de Software",
+    "numero": "112",
+    "capacidade": 32,
+    "temComputador": true,
+    "localizacao": "Bloco A - 1º Andar",
+    "recursosDidaticos": "Computadores i7, Dual Monitor"
+  },
+  {
+    "nome": "Sala de Línguas",
+    "numero": "301",
+    "capacidade": 20,
+    "temComputador": true,
+    "localizacao": "Bloco B - 3º Andar",
+    "recursosDidaticos": "Headsets, Software de tradução"
+  },
+  {
+    "nome": "Sala de Dinâmicas",
+    "numero": "408",
+    "capacidade": 50,
+    "temComputador": false,
+    "localizacao": "Bloco C - 2º Andar",
+    "recursosDidaticos": "Espaço amplo, Puffs, Flipchart"
+  }
+]
